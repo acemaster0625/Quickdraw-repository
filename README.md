@@ -9,3 +9,4 @@ issue management, branching, commits, and pull requests.
 - Pull request management
 - Version control
 - Project documentation
+- Team member invitation received
