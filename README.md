@@ -10,3 +10,4 @@ issue management, branching, commits, and pull requests.
 - Version control
 - Project documentation
 - Team member invitation received
+- YOLO again
